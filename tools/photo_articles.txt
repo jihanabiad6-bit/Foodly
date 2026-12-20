@@ -1,0 +1,136 @@
+couscous-royal-marocain|Couscous
+tajine-poulet-citron-olives|Tajine
+harira-marocaine-express|Harira
+zaalouk-marocain|Zaalouk
+taktouka-et-oeufs|Taktouka
+lentilles-marocaines-economiques|Adas
+bibimbap-coreen-equilibre|Bibimbap
+bulgogi-poulet-express|Bulgogi
+japchae-nouilles-legumes|Japchae
+pates-tomate-basilic-fromage|Pasta al pomodoro
+pizza-margherita-maison|Pizza Margherita
+risotto-poulet-legumes|Risotto
+ramen-poulet-oeuf-mollet|Ramen
+donburi-poulet-riz|Oyakodon
+salade-grecque-mediterraneenne|Greek salad
+bowl-legumes-mediterraneen|Buddha bowl
+ratatouille-francaise|Ratatouille
+tacos-poulet-maison|Taco
+curry-poulet-indien|Chicken curry
+menemen-turc-matin|Menemen
+riz-saute-chinois-oeuf|Fried rice
+tajine-legumes-saison|Tajine
+sandwich-kefta-marocain|Kofta
+sandwich-thon-olives|Tuna sandwich
+salade-marocaine-tomate-poivron|Moroccan salad
+soupe-semoule-lait|Semolina pudding
+loubia-marocaine|Loubia
+msemen-oeufs-fromage|Msemen
+poulet-roti-pommes-terre|Roast chicken
+bissara-marocaine|Bissara
+maakouda-pommes-terre|Maakouda
+tajine-oeufs-kefta|Tajine
+riz-poulet-epices-maroc|Chicken and rice
+kimchi-fried-rice-express|Kimchi fried rice
+korean-veggie-pancake|Yachaejeon
+korean-soy-noodles|Korean noodles
+korean-egg-roll|Gyeran-mari
+korean-beef-rice-bowl|Bulgogi
+korean-spicy-chicken-wings|Korean fried chicken
+korean-tofu-spinach-bowl|Bibimbap
+korean-tuna-mayo-bowl|Chamchi mayonnaise deopbap
+korean-street-toast|Korean street toast
+lasagne-bolognaise-etudiante|Lasagna
+pates-arrabbiata|Penne all'arrabbiata
+pates-thon-tomate|Spaghetti with tuna
+frittata-legumes-fromage|Frittata
+salade-caprese-economique|Insalata Caprese
+pates-epinards-creme|Pasta
+risotto-tomate-basilic|Risotto
+bruschetta-tomate-ail|Bruschetta
+pates-poulet-creme|Fettuccine Alfredo
+minestrone-legumes|Minestrone
+focaccia-express-poele|Focaccia
+lasagne-legumes-grilles|Vegetable lasagna
+curry-japonais-poulet|Japanese curry
+onigiri-thon-riz|Onigiri
+sushi-bowl-saumon-avocat|Chirashizushi
+yakisoba-nouilles-sautees|Yakisoba
+tamagoyaki-omelette|Tamagoyaki
+teriyaki-poulet-riz|Teriyaki
+okonomiyaki-chou-oeuf|Okonomiyaki
+ramen-vegetarien-legumes|Ramen
+katsu-poulet-croustillant|Chicken katsu
+soupe-nouilles-claire|Ramen
+wrap-poulet-mediterraneen|Chicken wrap
+legumes-grilles-herbes|Grilled vegetables
+salade-lentilles-mediterraneenne|Lentil salad
+mujaddara-riz-lentilles|Mujaddara
+houmous-maison-pain|Hummus
+salade-thon-pois-chiches|Tuna salad
+riz-espagnol-poulet|Paella
+omelette-espagnole-patatas|Tortilla de patatas
+bowl-yaourt-avoine-matin|Yogurt
+aubergines-farcies-viande|Stuffed eggplant
+soupe-tomate-rotie|Tomato soup
+wrap-vegetarien-houmous|Vegetable wrap
+courgettes-sautees-oeufs|Zucchini and eggs
+omelette-fines-herbes|Omelette
+quiche-epinards-fromage|Quiche
+gratin-pommes-terre|Gratin dauphinois
+crepes-salees-poulet|Crêpe
+crepes-sucrees-express|Crêpe
+potage-carottes-pommes-terre|Carrot soup
+croque-monsieur-poele|Croque-monsieur
+poulet-moutarde-riz|Chicken with mustard sauce
+quesadillas-fromage-haricots|Quesadilla
+burrito-bowl-poulet-riz|Burrito
+huevos-rancheros|Huevos rancheros
+chili-sin-carne-lentilles|Chili sin carne
+chili-con-carne-riz|Chili con carne
+fajitas-poulet-poivrons|Fajita
+tacos-oeufs-brouilles|Breakfast burrito
+dahl-lentilles-indien|Dal
+chana-masala-pois-chiches|Chana masala
+aloo-gobi-pommes-terre|Aloo gobi
+palak-egg-curry|Palak paneer
+poulet-tikka-riz|Chicken tikka
+naan-rapide-yaourt|Naan
+biryani-poulet-simplifie|Biryani
+borek-fromage-epinards|Börek
+lahmacun-express-viande|Lahmacun
+soupe-lentilles-turque|Mercimek çorbası
+chow-mein-poulet|Chow mein
+poulet-aigre-doux-riz|Sweet and sour chicken
+soupe-chinoise-oeuf|Egg drop soup
+mac-and-cheese-etudiant|Macaroni and cheese
+pancakes-avoine-lait|Pancake
+burger-poulet-maison|Chicken sandwich
+hash-browns-oeuf|Hash browns
+tajine-pommes-terre-oeufs|Tajine
+salade-riz-thon-maroc|Rice salad
+soupe-legumes-marocaine|Vegetable soup
+kimbap-thon-express|Gimbap
+ramyeon-oeuf-epinards|Ramyeon
+pates-ail-huile-olive|Spaghetti aglio e olio
+gnocchi-poele-tomate|Gnocchi
+riz-saute-japonais-poulet|Chāhan
+salade-concombre-thon-jp|Cucumber salad
+pita-poulet-yaourt|Chicken souvlaki
+salade-pois-chiches-carottes|Chickpea salad
+tartine-oeuf-tomate-fr|Eggs on toast
+gratin-pates-fromage|Pasta bake
+tacos-vegetarien-lentilles|Taco
+riz-epice-lentilles-indien|Khichdi
+wrap-kefta-turc|Döner kebab
+nouilles-sautees-legumes-cn|Lo mein
+baghrir-miel-maroc|Baghrir
+salade-oranges-cannelle-maroc|Orange salad
+mousse-yaourt-miel-fr|Yogurt
+pain-perdu-francais|French toast
+panna-cotta-express-it|Panna cotta
+riz-au-lait-italien|Rice pudding
+dorayaki-japonais|Dorayaki
+sutlac-turc-riz|Sütlaç
+flan-espagnol-express|Crème caramel
+mug-cake-yaourt-usa|Mug cake
