@@ -230,9 +230,8 @@ export const RegisterPage: React.FC = () => {
                 </div>
 
                 {plan === 'premium' && (
-                  <div className="p-4 rounded-xl bg-[#E8F3EA]/60 dark:bg-[#1E3B2B]/50 space-y-3">
-                    <p className="text-sm font-bold text-[#174D36] dark:text-[#8DBF91]">{t('auth.premiumSignupTitle')}</p>
-                    <p className="text-xs text-[#78847C]">{t('auth.demoPaymentNote')}</p>
+                  <div className="space-y-3">
+                    <p className="text-sm text-[#78847C]">{t('auth.demoPaymentNote')}</p>
                     <Input
                       label={t('auth.cardholderName')}
                       required={plan === 'premium'}
